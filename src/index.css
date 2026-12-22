@@ -1,0 +1,284 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding-top: 80px;
+  overflow-x: hidden;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.navbar .nav-link:hover {
+  color: #d7ce95 !important;
+  transition: 0.2s ease-in-out;
+}
+
+
+/* Hero */
+.hero-slide {
+  min-height: calc(100vh - 80px);
+  padding: 60px 0 90px;
+}
+
+.hero-title {
+  font-weight: 800;
+  line-height: 1.05;
+  font-size: clamp(2.5rem, 5.5vw, 5rem);
+}
+
+.hero-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  max-width: 540px;
+  margin-top: 1.5rem;
+}
+
+.hero-img {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+
+.btn-hero {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+.btn-hero-white {
+  background: #fff;
+  color: #111;
+  border: 2px solid #fff;
+}
+.btn-hero-outline {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+.btn-hero:hover {
+  background: #111;
+  border-color: #111;
+  color: #fff;
+}
+
+#home .carousel-indicators {
+  bottom: 20px;
+}
+
+
+/* About */
+
+.about-section {
+  padding: 100px 0;
+  background: #fff;
+}
+
+.about-title {
+  font-weight: 500;
+  font-size: clamp(2rem, 3.2vw, 3rem);
+  line-height: 1.2;
+  color: #222;
+  margin-bottom: 1.5rem;
+}
+
+.about-lead {
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: #777;
+}
+
+.about-block {
+  padding: 100px 0;
+  background: #fff;
+}
+
+#flexibility {
+  scroll-margin-top: 100px;
+}
+
+.about-text {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #777;
+  margin-bottom: 2rem;
+}
+
+.about-img {
+  width: 100%;
+  height: auto;
+}
+
+.btn-continue {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  border: 2px solid #43cbcd;
+  border-radius: 50px;
+  color: #43cbcd;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.btn-continue:hover {
+  background: var(--teal);
+  color: #3b9fa0;
+}
+
+
+.gallery-img{
+  height: 450px;
+  width: 520px;
+  object-fit: cover;
+}
+
+
+/* Features */
+.features-left {
+  background: #47ece5;
+}
+
+.features-list {
+  max-width: 600px;
+}
+
+.feature-item:last-child {
+  margin-bottom: 0 !important;
+}
+
+.feature-number {
+  font-family: "Montserrat", sans-serif;
+  font-size: 2.6rem;
+  font-weight: 500;
+  line-height: 1;
+  color: #222;
+  min-width: 80px;
+}
+
+.feature-title {
+  font-size: 1.9rem;
+  font-weight: 500;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.feature-text {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #222;
+}
+
+
+
+/* Colors */
+.colors-section {
+  background: #fff;
+  padding-top: 80px !important;
+  padding-bottom: 80px !important;
+}
+
+.colors-title {
+  font-weight: 500;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  color: #222;
+  margin-bottom: 1.2rem;
+}
+
+.colors-text {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #777;
+}
+
+.colors-img {
+  max-height: 480px;
+  width: auto;
+  transition: transform 0.3s ease;
+}
+
+.colors-img:hover {
+  transform: translateY(-8px);
+}
+
+
+/* Design */
+.design-section {
+  background-size: cover;
+  background-position: center;
+  min-height: 560px;
+}
+
+.design-box {
+  background: rgba(150, 115, 90, 0.85);
+}
+
+.design-title {
+  font-weight: 500;
+  font-size: clamp(2rem, 3vw, 3rem);
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.design-lead {
+  font-size: 1.5rem;
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+}
+
+.design-text {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* Newsletter */
+.newsletter-band {
+  background: #46e085;
+}
+
+
+/*product card*/
+
+.btn-buy {
+  background: transparent;
+  color: #43cbcd;
+  border: 2px solid #43cbcd;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all 0.3s;
+}
+
+.btn-buy:hover{
+  background: #43cbcd;
+  color: #fff;
+  border-color: #43cbcd;
+}
+
+
+/* Footer */
+.footer-link:hover {
+  color: #43cbcd;
+}
